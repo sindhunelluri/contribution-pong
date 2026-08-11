@@ -1,0 +1,9 @@
+{
+  "name": "contribution-pong",
+  "version": "1.0.0",
+  "description": "GitHub Contribution Pong for Sindhu Nelluri",
+  "main": "generate.js",
+  "scripts": {
+    "generate": "node generate.js"
+  }
+}
